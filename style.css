@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #d9534f;
+}
+
+#sosBtn {
+  background: #d9534f;
+  color: white;
+  font-size: 24px;
+  padding: 20px 40px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: background 0.3s ease;
+}
+
+#sosBtn:hover {
+  background: #c9302c;
+}
+
+.contact-section {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* Status message styling */
+#status {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #5cb85c; /* green for success */
+}
+
+#status.error {
+  color: #d9534f; /* red for errors */
+}
+
+#status a {
+  color: #0275d8; /* blue for links */
+  text-decoration: none;
+}
+
+#status a:hover {
+  text-decoration: underline;
+}
+
+/* Saved contacts */
+#savedContacts {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  #sosBtn {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 20px;
+  }
+  input {
+    width: 100%;
+  }
+}

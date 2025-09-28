@@ -1,0 +1,2 @@
+# Ignore JS config with sensitive keys
+config.js
